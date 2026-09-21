@@ -39,7 +39,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-zinc-900">
+      <body className="min-h-full flex flex-col bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-50">
+        <header className="border-b border-zinc-200 px-6 py-4 dark:border-zinc-800 sm:px-8">
+          <div className="mx-auto flex w-full max-w-3xl items-center gap-2.5">
+            <span className="flex h-6 w-6 items-center justify-center rounded bg-zinc-900 text-xs font-bold text-white dark:bg-zinc-50 dark:text-zinc-900">
+              U
+            </span>
+            <span className="font-semibold tracking-tight text-zinc-950 dark:text-zinc-50">
+              UNRULENT
+            </span>
+          </div>
+        </header>
         {children}
       </body>
     </html>
