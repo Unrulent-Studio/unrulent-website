@@ -1,0 +1,8 @@
+# Cloudflare Pages serves extensionless routes as application/octet-stream by
+# default; next/og's opengraph-image/twitter-image routes have no extension,
+# and some social crawlers (Facebook in particular) reject non-image content
+# types outright regardless of the og:image:type meta tag.
+/opengraph-image
+  Content-Type: image/png
+/twitter-image
+  Content-Type: image/png
