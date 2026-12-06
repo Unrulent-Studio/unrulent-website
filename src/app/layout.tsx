@@ -3,7 +3,8 @@ import "@fontsource/permanent-marker/400.css";
 import "@fontsource/anton/400.css";
 import "@fontsource-variable/space-grotesk";
 import "./globals.css";
-import { site } from "@/data/site";
+import { Footer, Header } from "@/components/SiteChrome";
+import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -34,7 +35,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="antialiased">
-      <body className="flex min-h-screen flex-col">{children}</body>
+      <body className="flex min-h-screen flex-col">
+        <Header />
+        <main className="flex-1 overflow-x-clip">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }

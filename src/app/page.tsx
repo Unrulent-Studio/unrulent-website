@@ -2,15 +2,9 @@ import { Drips } from "@/components/Drips";
 import { Marquee } from "@/components/Marquee";
 import { ProjectPoster } from "@/components/ProjectPoster";
 import { SprayWall } from "@/components/SprayWall";
-import { projects } from "@/data/projects";
-import { site } from "@/data/site";
+import { site } from "@/content/site";
+import { getProjects } from "@/lib/projects";
 import { tornEdges } from "@/lib/rough";
-
-const nav = [
-  { href: "#work", label: "The Wall" },
-  { href: "#craft", label: "What we do" },
-  { href: "#rules", label: "Rules" },
-];
 
 const crafts = [
   {
@@ -62,79 +56,42 @@ const rules = [
 export default function Home() {
   return (
     <>
-      <Header />
-      <main className="flex-1 overflow-x-clip">
-        <Hero />
+      <Hero />
 
-        <div className="relative z-10 -mx-10 -my-7 -rotate-2">
-          <Marquee
-            words={[
-              "Custom software",
-              "Web apps",
-              "Games",
-              "No templates",
-              "No boring",
-              "Built loud",
-            ]}
-          />
-        </div>
-
-        <Work />
-
-        <Craft />
-
-        <div className="relative z-10 -mx-10 -my-7 rotate-1">
-          <Marquee
-            tone="purp"
-            reverse
-            words={[
-              "Ruthless development",
-              "Extra coat included",
-              "Shipped, not sketched",
-              "Unrulent since day one",
-            ]}
-          />
-        </div>
-
-        <Rules />
-
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  );
-}
-
-function Header() {
-  return (
-    <header className="sticky top-0 z-50 border-b-2 border-chalk/10 bg-ink/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-        <a href="#top" className="shrink-0" aria-label="UNRULENT, back to top">
-          {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
-          <img
-            src="/brand/unrulent-logo.webp"
-            alt="UNRULENT"
-            width={160}
-            height={44}
-            className="h-9 w-auto sm:h-10"
-          />
-        </a>
-        <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
-          {nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="poster text-lg tracking-wide text-chalk/80 transition-colors hover:text-gold"
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
-        <a href="#contact" className="btn-spray px-4! py-2! text-base!">
-          Start a project
-        </a>
+      <div className="relative z-10 -mx-10 -my-7 -rotate-2">
+        <Marquee
+          words={[
+            "Custom software",
+            "Web apps",
+            "Games",
+            "No templates",
+            "No boring",
+            "Built loud",
+          ]}
+        />
       </div>
-    </header>
+
+      <Work />
+
+      <Craft />
+
+      <div className="relative z-10 -mx-10 -my-7 rotate-1">
+        <Marquee
+          tone="purp"
+          reverse
+          words={[
+            "Ruthless development",
+            "Extra coat included",
+            "Shipped, not sketched",
+            "Unrulent since day one",
+          ]}
+        />
+      </div>
+
+      <Rules />
+
+      <Contact />
+    </>
   );
 }
 
@@ -237,6 +194,7 @@ function SectionTitle({
 }
 
 function Work() {
+  const projects = getProjects();
   return (
     <section id="work" className="wall-dim relative py-28 sm:py-36">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -251,7 +209,7 @@ function Work() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2">
+        <div className="grid grid-cols-1 items-start gap-x-10 gap-y-16 md:grid-cols-2">
           {projects.map((project, i) => (
             <ProjectPoster key={project.slug} project={project} index={i} />
           ))}
@@ -419,28 +377,5 @@ function Contact() {
         </a>
       </div>
     </section>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className="asphalt border-t-4 border-purp">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-10 sm:flex-row sm:px-6">
-        {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
-        <img
-          src="/brand/unrulent-logo.webp"
-          alt="UNRULENT"
-          width={200}
-          height={55}
-          className="h-12 w-auto"
-        />
-        <p className="tag text-center text-chalk/60">
-          No rules were followed in the making of this website.
-        </p>
-        <p className="text-sm text-chalk/50">
-          © {new Date().getFullYear()} UNRULENT
-        </p>
-      </div>
-    </footer>
   );
 }

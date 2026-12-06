@@ -1,0 +1,23 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 3,
+  "title": "FOLLOWING",
+  "kind": "game",
+  "status": "in-the-works",
+  "accent": "pink",
+  "tagline": "Start in a garage. End up on the news.",
+  "summary": "A darkly funny management sim. You begin as a nobody with a big idea and a rented garage and grow a modern-day movement into a compound, a media empire, or a smoking crater of scandal. It satirises the playbook, not the faith.",
+  "body": [
+    "You start as a nobody with a big idea and a rented garage. From there you grow a modern-day movement into a compound, a media empire, a recognised religion, or a smoking crater of scandal.",
+    "Everything happens in a living, animated town. Little followers walk, preach, gossip, doubt and defect, and every one of them is a named character with traits, needs and a story. Every tactic trades growth for heat, loyalty for freedom, money for reputation. There's no free lunch, only deferred scandals.",
+    "Your opponents aren't monsters in a dungeon: they're journalists, ex-members, worried families, regulators and the tax office. No magic, no combat. Miracles are staged, coincidences or placebo, and the game winks at that.",
+    "It satirises the playbook, not the faith: how high-control groups recruit, hold on to people, make money and dodge scrutiny. It never names a real organisation."
+  ],
+  "highlights": [
+    "A living, animated town full of named followers",
+    "Journalists, ex-members, regulators and the tax office as rivals",
+    "Endless career with milestones and setbacks",
+    "Touch-first, built for phones"
+  ],
+  "platforms": ["iOS", "Android"]
+}

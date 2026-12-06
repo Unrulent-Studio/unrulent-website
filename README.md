@@ -12,16 +12,33 @@ brick walls, a hero you can spray-paint on.
 
 ## Content
 
-| What                             | Where                                                |
-| -------------------------------- | ---------------------------------------------------- |
-| Projects on the wall             | `src/data/projects.ts`                               |
-| Contact email, site title, URL   | `src/data/site.ts`                                   |
-| Page sections & copy             | `src/app/page.tsx`                                   |
-| Logo, brick texture, project art | `public/brand`, `public/textures`, `public/projects` |
+| What                            | Where                             |
+| ------------------------------- | --------------------------------- |
+| Projects (one JSON per project) | `content/projects/<slug>.json`    |
+| Project artwork & trailers      | `public/projects/<slug>/`         |
+| Contact email, site title, URL  | `src/content/site.ts`             |
+| Homepage sections & copy        | `src/app/page.tsx`                |
+| Logo, textures                  | `public/brand`, `public/textures` |
 
-**Adding a project:** append an entry to `projects` in `src/data/projects.ts`
-(put screenshots/GIFs in `public/projects/`). Order in the array is order on
-the wall. `npm test` checks the data.
+### Adding a project
+
+1. Create `content/projects/<slug>.json` (copy an existing one). The file
+   name is the slug and the URL of its landing page: `/work/<slug>`.
+   `"$schema": "./project.schema.json"` gives autocomplete and validation in
+   VS Code and most editors.
+2. Put its artwork in `public/projects/<slug>/` and reference files by name
+   in `media` (`"src": "cover.webp"`):
+   - `cover`: shown on the wall poster and used as the social preview image.
+   - `video`: trailer on the landing page (`poster` = still frame).
+   - `gallery`: screenshots shown on the landing page.
+3. `order` sets the position on the wall. `status: "live"` needs a `url`.
+
+The build (and `npm test`) validates every project file against
+`content/projects/project.schema.json` and checks that every referenced
+media file exists, so a typo fails loudly instead of shipping a broken page.
+
+Keep trailers web-sized (e.g. 720p H.264, `-movflags +faststart`); the Data
+Tycoon one is ~3 MB for 33 s.
 
 ## Development
 

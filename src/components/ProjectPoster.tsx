@@ -1,16 +1,9 @@
 import Image from "next/image";
-import { kindLabel, statusLabel, type Project } from "@/data/projects";
+import Link from "next/link";
+import { kindLabel, type Project } from "@/lib/projects";
 import { tornEdges } from "@/lib/rough";
-
-const accents: Record<
-  Project["accent"],
-  { band: string; text: string; ink: string }
-> = {
-  purple: { band: "bg-purp", text: "text-chalk", ink: "text-purp-deep" },
-  yellow: { band: "bg-gold", text: "text-ink", ink: "text-[#8a6d00]" },
-  pink: { band: "bg-hot", text: "text-ink", ink: "text-[#b0105a]" },
-  cyan: { band: "bg-ice", text: "text-ink", ink: "text-[#00788c]" },
-};
+import { accents } from "./projectStyle";
+import { StatusStamp } from "./StatusStamp";
 
 const tilts = ["-1.6deg", "1.2deg", "-0.8deg", "1.8deg", "-1.2deg"];
 
@@ -22,11 +15,13 @@ export function ProjectPoster({
   index: number;
 }) {
   const a = accents[project.accent];
-  const live = project.status === "live";
+  const href = `/work/${project.slug}`;
+  const cover = project.media?.cover;
+  const hasVideo = !!project.media?.video;
   return (
     <article
       id={project.slug}
-      className="group relative transition-transform duration-300 hover:z-10 hover:rotate-0! hover:scale-[1.02]"
+      className="group relative transition-transform duration-300 hover:z-10 hover:scale-[1.02] hover:rotate-0!"
       style={{ rotate: tilts[index % tilts.length] }}
     >
       <div className="tape relative drop-shadow-[0_18px_22px_rgb(0_0_0/0.6)]">
@@ -43,73 +38,75 @@ export function ProjectPoster({
                 #{String(index + 1).padStart(2, "0")}
               </span>
             </div>
-            <h3 className="poster mt-3 text-5xl sm:text-6xl">
-              {project.title}
+            <h3 className="poster mt-3 pr-24 text-5xl sm:text-6xl">
+              <Link href={href} className="after:absolute after:inset-0">
+                {project.title}
+              </Link>
             </h3>
             {project.subtitle && (
               <p className="mt-2 text-sm font-medium opacity-80">
                 {project.subtitle}
               </p>
             )}
-            <span
-              className={`poster absolute top-6 right-5 rotate-12 rounded-md border-4 px-2 py-0.5 text-lg tracking-widest ${
-                live
-                  ? "border-[#0f8a3c] bg-chalk/80 text-[#0f8a3c]"
-                  : "border-ink/80 text-ink/80 mix-blend-multiply"
-              }`}
-            >
-              {statusLabel[project.status]}
-            </span>
+            <StatusStamp
+              status={project.status}
+              className="absolute top-6 right-5"
+            />
           </header>
 
           <div className="flex flex-1 flex-col gap-4 px-6 pt-5 pb-9">
-            {project.image && (
-              <figure className="-rotate-1 border-4 border-chalk bg-ink shadow-lg">
+            {cover && (
+              <Link
+                href={href}
+                tabIndex={-1}
+                className="relative block -rotate-1 border-4 border-chalk bg-ink shadow-lg"
+              >
                 <Image
-                  src={project.image.src}
-                  alt={project.image.alt}
-                  width={project.image.width}
-                  height={project.image.height}
+                  src={cover.src}
+                  alt={cover.alt}
+                  width={cover.width}
+                  height={cover.height}
                   unoptimized
                   className="h-auto w-full"
                 />
-                {project.image.caption && (
-                  <figcaption className="tag bg-chalk px-2 pt-1 text-xs text-ink/70">
-                    {project.image.caption}
-                  </figcaption>
+                {hasVideo && (
+                  <span className="poster absolute bottom-3 left-3 inline-flex items-center gap-2 bg-gold px-3 py-1 text-ink shadow-[3px_3px_0_#000]">
+                    <span aria-hidden>▶</span> Watch the trailer
+                  </span>
                 )}
-              </figure>
+              </Link>
             )}
             <p className={`tag text-2xl leading-tight ${a.ink}`}>
               {project.tagline}
             </p>
-            <p className="text-base leading-7 text-ink/85">
-              {project.description}
-            </p>
+            <p className="text-base leading-7 text-ink/85">{project.summary}</p>
             <ul className="flex flex-col gap-1.5 text-sm font-medium text-ink/90">
               {project.highlights.map((h) => (
                 <li key={h} className="flex gap-2">
-                  <span className={`${a.ink}`} aria-hidden>
+                  <span className={a.ink} aria-hidden>
                     ✱
                   </span>
                   {h}
                 </li>
               ))}
             </ul>
-            <div className="mt-auto pt-3">
-              {project.url ? (
+            <div className="relative z-10 mt-auto flex flex-wrap items-center gap-3 pt-3">
+              <Link
+                href={href}
+                className="poster inline-flex items-center gap-2 bg-ink px-4 py-2 text-lg text-chalk transition-colors hover:bg-purp"
+              >
+                The full story <span aria-hidden>→</span>
+              </Link>
+              {project.url && (
                 <a
                   href={project.url}
                   target="_blank"
                   rel="noopener"
-                  className="poster inline-flex items-center gap-2 bg-ink px-4 py-2 text-lg text-chalk transition-colors hover:bg-purp"
+                  className="poster inline-flex items-center gap-2 border-2 border-ink px-3 py-1.5 text-lg text-ink transition-colors hover:bg-ink hover:text-chalk"
                 >
-                  Check it out <span aria-hidden>↗</span>
+                  {project.kind === "game" ? "Play it" : "Open it"}{" "}
+                  <span aria-hidden>↗</span>
                 </a>
-              ) : (
-                <span className="tag text-base text-ink/60">
-                  Coming soon to a wall near you.
-                </span>
               )}
             </div>
           </div>
