@@ -1,0 +1,37 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 2,
+  "title": "Data Tycoon",
+  "kind": "game",
+  "status": "in-the-works",
+  "accent": "yellow",
+  "tagline": "Play it clean. Or very, very dirty.",
+  "summary": "An endless data-empire tycoon. Found businesses, harvest user data, refine it into profiles and sell them to advertisers, insurers, politicians, or people who don't ask questions, while governments, the press, activists and hackers push back.",
+  "body": [
+    "You run a data company. Social networks, flashlight apps, smart speakers: harvest everything, refine it into profiles and sell to whoever pays. Insurers. Advertisers. A suspiciously generous political campaign.",
+    "Every business can run ethical, standard, aggressive or flat-out illegal. The dirtier you play, the faster the money comes in, and the more heat you build up. Every choice comes back, even the ones you paid to forget: police raids, fines, parliamentary hearings on live TV.",
+    "There's no win and no lose. The empire grows forever, in a shared world with a public player marketplace."
+  ],
+  "highlights": [
+    "Endless: the empire grows forever",
+    "Ethical, standard, aggressive or illegal, per business",
+    "Heat, raids, press and hearings push back",
+    "Shared world with a public player marketplace"
+  ],
+  "platforms": ["Browser", "PC & Mac (Steam)", "iOS", "Android"],
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 720,
+      "height": 540,
+      "alt": "Data Tycoon: a neon hex map of data centres with the caption 'Harvest everything. Social networks, flashlight apps, smart speakers…'"
+    },
+    "video": {
+      "src": "trailer.mp4",
+      "poster": "poster.webp",
+      "width": 720,
+      "height": 1280,
+      "title": "Data Tycoon trailer"
+    }
+  }
+}

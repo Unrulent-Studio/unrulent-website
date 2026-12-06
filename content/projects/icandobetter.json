@@ -1,0 +1,22 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 4,
+  "title": "iCanDoBetter",
+  "kind": "game",
+  "status": "in-the-works",
+  "accent": "purple",
+  "tagline": "Think you could run the country? Prove it.",
+  "summary": "A single-player political simulation. Found your own party, react to real-world events as they happen, and find out whether you really could do better.",
+  "body": [
+    "Everybody knows how they'd fix the country. iCanDoBetter hands you the keys: found your own party, react to real-world events as they happen, and find out whether you really could do better.",
+    "Win elections under the real rules of each country, form coalitions or govern alone, pass laws and balance a budget, while a simulated country responds. It all runs on live data and a real-time clock.",
+    "Germany, Austria, the Netherlands, the UK and Hungary are playable, across four different electoral systems."
+  ],
+  "highlights": [
+    "Germany, Austria, the Netherlands, the UK and Hungary playable",
+    "Four different electoral systems",
+    "Coalitions or single-party governments",
+    "Live data and a real-time clock"
+  ],
+  "platforms": ["Browser"]
+}

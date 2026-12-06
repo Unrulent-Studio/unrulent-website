@@ -1,34 +1,70 @@
 # unrulent-website
 
-UNRULENT's studio marketing/portfolio site. Next.js App Router, TypeScript,
-Tailwind CSS, statically exported and deployed to Cloudflare Pages.
+UNRULENT's studio site: the wall where every project goes up. Street-art look,
+brick walls, a hero you can spray-paint on.
 
 ## Stack
 
-- Next.js (App Router) with `output: "export"` — no server runtime, so it
-  ships as a plain static bundle to Cloudflare Pages.
-- TypeScript, Tailwind CSS.
-- Portfolio content lives in [`src/data/projects.ts`](src/data/projects.ts) —
-  a typed data module, not a CMS. Add a `url` to a project entry once it has
-  a public page to link to; that's the only change needed to promote a
-  teaser card into a full link.
+- Next.js (App Router) with `output: "export"`: the whole site is static HTML/CSS/JS.
+- Tailwind CSS v4. Fonts are self-hosted via Fontsource (Permanent Marker, Anton,
+  Space Grotesk), so builds need no Google Fonts access.
+- Served by nginx in a Docker image; deployed with Coolify via `docker-compose.yml`.
+
+## Content
+
+| What                            | Where                             |
+| ------------------------------- | --------------------------------- |
+| Projects (one JSON per project) | `content/projects/<slug>.json`    |
+| Project artwork & trailers      | `public/projects/<slug>/`         |
+| Contact email, site title, URL  | `src/content/site.ts`             |
+| Homepage sections & copy        | `src/app/page.tsx`                |
+| Logo, textures                  | `public/brand`, `public/textures` |
+
+### Adding a project
+
+1. Create `content/projects/<slug>.json` (copy an existing one). The file
+   name is the slug and the URL of its landing page: `/work/<slug>`.
+   `"$schema": "./project.schema.json"` gives autocomplete and validation in
+   VS Code and most editors.
+2. Put its artwork in `public/projects/<slug>/` and reference files by name
+   in `media` (`"src": "cover.webp"`):
+   - `cover`: shown on the wall poster and used as the social preview image.
+   - `video`: trailer on the landing page (`poster` = still frame).
+   - `gallery`: screenshots shown on the landing page.
+3. `order` sets the position on the wall. `status: "live"` needs a `url`.
+
+The build (and `npm test`) validates every project file against
+`content/projects/project.schema.json` and checks that every referenced
+media file exists, so a typo fails loudly instead of shipping a broken page.
+
+Keep trailers web-sized (e.g. 720p H.264, `-movflags +faststart`); the Data
+Tycoon one is ~3 MB for 33 s.
 
 ## Development
 
 ```bash
 npm install
-npm run dev       # local dev server
-npm run lint       # eslint
-npm run typecheck  # tsc --noEmit
-npm test           # data loader smoke test
+npm run dev        # http://localhost:3000
+npm run lint
+npm run typecheck
+npm test           # project data checks
 npm run build      # static export to ./out
 ```
 
-CI (`.github/workflows/ci.yml`) runs format check, lint, typecheck, tests,
-and build on every push/PR.
+CI runs format check, lint, typecheck, tests, the static build, and a Docker
+image build + smoke test.
 
-## Deployment
+## Deployment (Coolify)
 
-Static export output (`./out`) deploys to Cloudflare Pages. See the
-Cloudflare Pages dashboard for the connected project and custom domain
-configuration.
+1. In Coolify: **New resource → Public/Private Repository → Build pack: Docker Compose**,
+   pick this repo and branch `main`, compose file `docker-compose.yml`.
+2. Set the domain on the `web` service (e.g. `https://unrulent.com`, and
+   `https://www.unrulent.com` if wanted). Coolify's proxy handles TLS.
+3. Deploy. Enable auto-deploy on push via the GitHub app/webhook.
+
+The image is multi-stage: Node builds the static export, then only nginx and
+the files ship (`/healthz` is the health endpoint). Run it locally with:
+
+```bash
+docker compose up --build   # then open the container on port 80
+```

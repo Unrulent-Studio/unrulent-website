@@ -1,0 +1,24 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 1,
+  "title": "PawPath",
+  "kind": "web-app",
+  "status": "live",
+  "accent": "cyan",
+  "tagline": "Hot asphalt? Not on our watch.",
+  "summary": "A free map for planning today's dog walk: which paths are kind to paws right now, where it's shady, where your dog may run off-leash, and where to find water, bins and bag dispensers. Then it plans the walk around all of it.",
+  "body": [
+    "Asphalt in the sun can be far too hot for paws while the grass path right next to it is fine. PawPath colours every path by how hot its own surface gets right now, counts paths under trees as cooler, and hatches woods and tree rows so you can see the shade at a glance.",
+    "On top of that: off-leash areas, fenced dog parks, leash-required and no-dogs zones, official bathing spots, benches, bins, poop-bag dispensers, drinking water and public toilets. One line at the top says whether it's a good time to walk, based on paw temperature, UV, rain and air quality.",
+    "Plan a walk by tapping stops. The route prefers paths, cool surfaces and shade when it's hot and avoids places dogs aren't allowed. Then walk it with your position following along, save it on your phone, share it as a link or export a GPX.",
+    "No account, no app store, nothing tracked. It runs in any phone browser and installs like an app."
+  ],
+  "highlights": [
+    "Paw temperature, path by path, live",
+    "Route planner that prefers shade and cool surfaces",
+    "No account, no app store, nothing tracked",
+    "Covers the Netherlands and Germany"
+  ],
+  "platforms": ["Any phone browser", "Installable web app"],
+  "url": "https://pawpath.unrulent.com"
+}
