@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { site } from "@/content/site";
 
 const nav = [
   { href: "/#work", label: "The Wall" },
@@ -13,7 +14,7 @@ export function Header() {
         <Link href="/" className="shrink-0" aria-label="UNRULENT home">
           {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
           <img
-            src="/brand/unrulent-logo.webp"
+            src="/brand/logo.svg"
             alt="UNRULENT"
             width={160}
             height={44}
@@ -45,7 +46,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-10 sm:flex-row sm:px-6">
         {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
         <img
-          src="/brand/unrulent-logo.webp"
+          src="/brand/logo.svg"
           alt="UNRULENT"
           width={200}
           height={55}
@@ -54,8 +55,10 @@ export function Footer() {
         <p className="tag text-center text-chalk/60">
           No rules were followed in the making of this website.
         </p>
-        <p className="text-sm text-chalk/50">
-          © {new Date().getFullYear()} UNRULENT
+        <p className="text-center text-sm text-chalk/50 sm:text-right">
+          © {new Date().getFullYear()} {site.legal.businessName}
+          <br />
+          KvK {site.legal.kvk}
         </p>
       </div>
     </footer>
