@@ -111,7 +111,7 @@ function Hero() {
           <span className="sr-only">UNRULENT</span>
           {/* eslint-disable-next-line @next/next/no-img-element -- static export, LCP image */}
           <img
-            src="/brand/unrulent-logo.webp"
+            src="/brand/logo.svg"
             alt=""
             width={2000}
             height={547}

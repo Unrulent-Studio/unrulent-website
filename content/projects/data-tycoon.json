@@ -3,22 +3,28 @@
   "order": 2,
   "title": "Data Tycoon",
   "kind": "game",
-  "status": "in-the-works",
+  "status": "live",
   "accent": "yellow",
   "tagline": "Play it clean. Or very, very dirty.",
   "summary": "An endless data-empire tycoon. Found businesses, harvest user data, refine it into profiles and sell them to advertisers, insurers, politicians, or people who don't ask questions, while governments, the press, activists and hackers push back.",
   "body": [
     "You run a data company. Social networks, flashlight apps, smart speakers: harvest everything, refine it into profiles and sell to whoever pays. Insurers. Advertisers. A suspiciously generous political campaign.",
     "Every business can run ethical, standard, aggressive or flat-out illegal. The dirtier you play, the faster the money comes in, and the more heat you build up. Every choice comes back, even the ones you paid to forget: police raids, fines, parliamentary hearings on live TV.",
-    "There's no win and no lose. The empire grows forever, in a shared world with a public player marketplace."
+    "There's no win and no lose. The empire grows forever, in a shared world with a public player marketplace. Free to play in your browser on itch.io right now."
   ],
   "highlights": [
+    "Free, plays in your browser",
     "Endless: the empire grows forever",
     "Ethical, standard, aggressive or illegal, per business",
-    "Heat, raids, press and hearings push back",
-    "Shared world with a public player marketplace"
+    "Heat, raids, press and hearings push back"
   ],
-  "platforms": ["Browser", "PC & Mac (Steam)", "iOS", "Android"],
+  "platforms": [
+    "Browser (itch.io)",
+    "PC & Mac via Steam (soon)",
+    "iOS (soon)",
+    "Android (soon)"
+  ],
+  "url": "https://unrulent.itch.io/data-tycoon",
   "media": {
     "cover": {
       "src": "cover.webp",
