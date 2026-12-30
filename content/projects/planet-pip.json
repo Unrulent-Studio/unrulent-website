@@ -10,13 +10,13 @@
   "body": [
     "Your thumb wants something to do. Planet Pip gives it something better than a feed: five short rounds a day, mixed from the areas you're curious about. When today's set is done, it's done until tomorrow.",
     "There are thirteen areas to pick from, from history and science to music, language and psychology. Put events in order, find the hidden families, sort falling items against the clock or slide the dial to the right year. Every answer comes with a fact card and a link to read more, and the things you missed come back later.",
-    "Everything you discover builds up your planet: each area has its own hand-drawn landmark that grows in four stages. The levels adapt to you, area by area, so it stays tricky without getting mean."
+    "Everything you discover builds up your planet: each area has its own hand-drawn landmark that grows in four stages. The levels adapt to you, area by area, so it stays tricky without getting mean. No sign-up needed: just start. It's an early version and still growing, much like your planet."
   ],
   "highlights": [
     "Seven mini games, five short rounds a day",
     "Thirteen areas, with levels that adapt to you",
     "A planet that grows with what you learn",
-    "In English and German"
+    "No sign-up, in English and German"
   ],
   "platforms": ["Any browser", "Installable web app"],
   "url": "https://planet-pip.unrulent.com",
@@ -50,25 +50,25 @@
         "caption": "Find the Families"
       },
       {
+        "src": "catch-and-sort.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Catch & Sort game: items fall and are sorted into two baskets",
+        "caption": "Catch & Sort, against the clock"
+      },
+      {
+        "src": "pairs.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Pairs game: a memory game with facts that belong together",
+        "caption": "Pairs: memory with facts"
+      },
+      {
         "src": "time-dial.webp",
         "width": 780,
-        "height": 1560,
-        "alt": "Time Dial game: slide to the year of a historical event",
-        "caption": "Time Dial: name the year"
-      },
-      {
-        "src": "more-or-less.webp",
-        "width": 780,
-        "height": 1560,
-        "alt": "More or Less game asking who lived longer, Cleopatra or Atatürk",
-        "caption": "More or Less"
-      },
-      {
-        "src": "areas.webp",
-        "width": 780,
-        "height": 1560,
-        "alt": "List of knowledge areas with levels and discovered facts",
-        "caption": "Level up, area by area"
+        "height": 1688,
+        "alt": "Time Dial game after a guess, with the right year and a fact card",
+        "caption": "Time Dial, and the story behind it"
       }
     ]
   }
