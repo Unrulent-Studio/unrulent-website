@@ -16,7 +16,8 @@ brick walls, a hero you can spray-paint on.
 | ------------------------------- | --------------------------------- |
 | Projects (one JSON per project) | `content/projects/<slug>.json`    |
 | Project artwork & trailers      | `public/projects/<slug>/`         |
-| Contact email, site title, URL  | `src/content/site.ts`             |
+| Contact & legal details, URL    | `src/content/site.ts`             |
+| Privacy page                    | `src/app/privacy/page.tsx`        |
 | Homepage sections & copy        | `src/app/page.tsx`                |
 | Logo, textures                  | `public/brand`, `public/textures` |
 
