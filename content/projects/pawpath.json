@@ -20,5 +20,36 @@
     "Covers the Netherlands and Germany"
   ],
   "platforms": ["Any phone browser", "Installable web app"],
-  "url": "https://pawpath.unrulent.com"
+  "url": "https://pawpath.unrulent.com",
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Three PawPath screens: paw temperatures, a planned shady walk and the path map of a park"
+    },
+    "gallery": [
+      {
+        "src": "map.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "PawPath map of a park with paths coloured by how hot they are for paws and shade hatched",
+        "caption": "Every path, coloured for paws"
+      },
+      {
+        "src": "route.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "A 460 metre walk planned through the shade in PawPath",
+        "caption": "A walk that sticks to the shade"
+      },
+      {
+        "src": "paws.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "PawPath weather panel comparing paw temperatures on asphalt and grass",
+        "caption": "Asphalt or grass? It matters"
+      }
+    ]
+  }
 }

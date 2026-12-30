@@ -8,7 +8,7 @@ import { Ajv2020 } from "ajv/dist/2020.js";
  * them at build time; an invalid file fails the build with a clear message.
  */
 
-export type ProjectKind = "game" | "web-app" | "software";
+export type ProjectKind = "game" | "web-app" | "software" | "series";
 export type ProjectStatus = "live" | "in-the-works";
 export type ProjectAccent = "purple" | "yellow" | "pink" | "cyan";
 
@@ -54,6 +54,7 @@ export const kindLabel: Record<ProjectKind, string> = {
   game: "Game",
   "web-app": "Web app",
   software: "Custom software",
+  series: "Cartoon series",
 };
 
 export const statusLabel: Record<ProjectStatus, string> = {

@@ -1,0 +1,65 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 7,
+  "title": "Stoonz",
+  "kind": "series",
+  "status": "in-the-works",
+  "accent": "cyan",
+  "tagline": "Four friends, one couch, zero good decisions.",
+  "summary": "An original animated comedy series with a rough crayon look. Four friends, the old hippie who owns their regular hangout, and a talent for turning a quiet evening into a situation.",
+  "body": [
+    "CJ is the ambitious one and the first to rage when it goes wrong. Chuck makes loud entrances and trusts nobody's plan. Jimmy is impulsive, cheeky and fiercely loyal. Joey barely talks, but every line kills.",
+    "And then there's Olaf, who owns the place they never seem to leave and has seen it all before. They insult each other constantly and would do anything for each other.",
+    "Stoonz is our own series, in a crayon style where you can see every stroke. It's in development. More when it's ready to leave the couch."
+  ],
+  "highlights": [
+    "Original animated comedy",
+    "Rough, hand-drawn crayon look",
+    "A recurring cast of five characters"
+  ],
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 960,
+      "height": 720,
+      "alt": "Chuck, Jimmy, Joey and CJ from Stoonz side by side on a couch"
+    },
+    "gallery": [
+      {
+        "src": "gang.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Chuck, Jimmy, Joey and CJ on the couch of their regular hangout",
+        "caption": "The usual spot"
+      },
+      {
+        "src": "joey-cj.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Close-up of Joey, purple and deadpan, next to CJ with big white shades",
+        "caption": "Joey and CJ"
+      },
+      {
+        "src": "chuck-olaf.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Chuck in 3D glasses next to Olaf with his grey afro at the bar",
+        "caption": "Chuck and Olaf"
+      },
+      {
+        "src": "olaf.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Olaf standing alone at the bar of his place",
+        "caption": "Olaf's place"
+      },
+      {
+        "src": "title.webp",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Stoonz title card: green crayon letters on purple",
+        "caption": "Title card"
+      }
+    ]
+  }
+}

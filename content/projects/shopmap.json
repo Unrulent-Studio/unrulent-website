@@ -1,0 +1,60 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 6,
+  "title": "shopMap",
+  "kind": "web-app",
+  "status": "in-the-works",
+  "accent": "yellow",
+  "tagline": "In, out, and the ice cream's still frozen.",
+  "summary": "Your shopping list as the shortest walk through the supermarket, on a map of the store, with chilled and frozen items picked up last.",
+  "body": [
+    "You know the walk: milk, then back for the pasta, then back again for the bananas, while the ice cream slowly gives up. shopMap turns your list into one route through the store, with numbered stops and the next one always on top.",
+    "It weighs the walking distance against how long cold things sit in your cart. You decide how strict it is.",
+    "Supermarkets don't publish where things are, so the map learns from you. Tick something off where the app sent you and the spot is confirmed. If it's not there, one tap puts it right. Unusual store? Rebuild the floor plan with the tile editor.",
+    "It runs on any phone, works offline in the store and needs no account. Got Home Assistant? It reads your to-do list and ticks things off there. The code is open source, and it's an open beta: it works, and we're still sanding the edges."
+  ],
+  "highlights": [
+    "The shortest route, on a map of your store",
+    "Chilled and frozen items come last",
+    "Built-in Home Assistant integration",
+    "No account, no tracking, works offline"
+  ],
+  "platforms": ["Any phone browser", "Home Assistant", "Self-hosted"],
+  "links": [
+    {
+      "label": "Code on GitHub",
+      "url": "https://github.com/Unrulent-Studio/shopMap"
+    }
+  ],
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Three shopMap screens: shopping list, route through the store and store map"
+    },
+    "gallery": [
+      {
+        "src": "list.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "shopMap shopping list with every item sorted into a store section",
+        "caption": "Type it, paste it or sync it"
+      },
+      {
+        "src": "route.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Numbered route through a demo supermarket with the next stop highlighted",
+        "caption": "The route, stop by stop"
+      },
+      {
+        "src": "store.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Store map with symbols showing which products are in which aisle",
+        "caption": "The map learns as you shop"
+      }
+    ]
+  }
+}
