@@ -1,6 +1,6 @@
 {
   "$schema": "./project.schema.json",
-  "order": 4,
+  "order": 5,
   "title": "iCanDoBetter",
   "kind": "game",
   "status": "in-the-works",
@@ -18,5 +18,43 @@
     "Coalitions or single-party governments",
     "Live data and a real-time clock"
   ],
-  "platforms": ["Browser"]
+  "platforms": ["Browser"],
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Three iCanDoBetter screens: poll trend, election night and the party overview"
+    },
+    "gallery": [
+      {
+        "src": "today.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Party overview with open requests, poll rating, members and funds",
+        "caption": "Your week as party leader"
+      },
+      {
+        "src": "polls.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Poll chart with the player's party climbing past established parties",
+        "caption": "From nowhere to third place"
+      },
+      {
+        "src": "election-night.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Election night: the player's party wins 60 seats in the Bundestag",
+        "caption": "Election night"
+      },
+      {
+        "src": "parliament.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Parliament screen with a four-party coalition and the Bundesrat vote count",
+        "caption": "Now keep the coalition together"
+      }
+    ]
+  }
 }

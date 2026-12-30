@@ -55,11 +55,20 @@ export function Footer() {
         <p className="tag text-center text-chalk/60">
           No rules were followed in the making of this website.
         </p>
-        <p className="text-center text-sm text-chalk/50 sm:text-right">
+        <address className="text-center text-sm leading-6 text-chalk/70 not-italic sm:text-right">
           © {new Date().getFullYear()} {site.legal.businessName}
           <br />
+          {site.legal.address}
+          <br />
+          <a
+            href={`mailto:${site.email}`}
+            className="underline underline-offset-4 transition-colors hover:text-gold"
+          >
+            {site.email}
+          </a>
+          <br />
           KvK {site.legal.kvk}
-        </p>
+        </address>
       </div>
     </footer>
   );

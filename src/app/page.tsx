@@ -203,9 +203,9 @@ function Work() {
             The Wall
           </SectionTitle>
           <p className="mb-16 max-w-md text-lg leading-8 text-chalk/75">
-            Games, web apps and the occasional thing that doesn&apos;t fit in a
-            box. Every piece built in-house, every one with our tag on it. More
-            going up all the time.
+            Games, web apps, a cartoon and the occasional thing that
+            doesn&apos;t fit in a box. Every piece built in-house, every one
+            with our tag on it. More going up all the time.
           </p>
         </div>
 
@@ -216,7 +216,7 @@ function Work() {
 
           <a
             href="#contact"
-            className="group relative flex min-h-80 rotate-1 flex-col items-center justify-center gap-4 rounded-sm border-4 border-dashed border-chalk/30 p-10 text-center transition hover:rotate-0 hover:border-gold md:col-span-2"
+            className={`group relative flex min-h-80 rotate-1 flex-col items-center justify-center gap-4 rounded-sm border-4 border-dashed border-chalk/30 p-10 text-center transition hover:rotate-0 hover:border-gold ${projects.length % 2 ? "self-stretch" : "md:col-span-2"}`}
           >
             <span className="tag text-2xl text-chalk/60 group-hover:text-gold">
               Reserved space

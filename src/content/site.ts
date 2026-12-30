@@ -8,6 +8,8 @@ export const site = {
   legal: {
     businessName: "UNRULENT",
     kvk: "96533625",
+    /** Must match the address in the KvK register. */
+    address: "Grote Brekkenstraat 21, 1317 BS Almere, NL",
   },
   description:
     "UNRULENT is a development studio that doesn't build by the book. Custom software, web apps and games, each with an extra coat of creativity.",

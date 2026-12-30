@@ -1,0 +1,75 @@
+{
+  "$schema": "./project.schema.json",
+  "order": 3,
+  "title": "Planet Pip",
+  "kind": "game",
+  "status": "live",
+  "accent": "purple",
+  "tagline": "Ten minutes a day. One growing planet.",
+  "summary": "A playful general-knowledge game, built as a healthy alternative to scrolling. Pick what you're curious about, play one short set of mini games a day, and watch your own little planet grow with everything you learn.",
+  "body": [
+    "Your thumb wants something to do. Planet Pip gives it something better than a feed: five short rounds a day, mixed from the areas you're curious about. When today's set is done, it's done until tomorrow.",
+    "There are thirteen areas to pick from, from history and science to music, language and psychology. Put events in order, find the hidden families, sort falling items against the clock or slide the dial to the right year. Every answer comes with a fact card and a link to read more, and the things you missed come back later.",
+    "Everything you discover builds up your planet: each area has its own hand-drawn landmark that grows in four stages. The levels adapt to you, area by area, so it stays tricky without getting mean. No sign-up needed: just start. It's an early version and still growing, much like your planet."
+  ],
+  "highlights": [
+    "Seven mini games, five short rounds a day",
+    "Thirteen areas, with levels that adapt to you",
+    "A planet that grows with what you learn",
+    "No sign-up, in English and German"
+  ],
+  "platforms": ["Any browser", "Installable web app"],
+  "url": "https://planet-pip.unrulent.com",
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Three Planet Pip screens: the Timeline game, the planet with today's set, and Find the Families"
+    },
+    "gallery": [
+      {
+        "src": "planet.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "Pip next to a small purple planet with landmarks, above today's set of five games",
+        "caption": "Your planet, today's set"
+      },
+      {
+        "src": "timeline.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "Timeline game: five historical events to put in order",
+        "caption": "Timeline: what came first?"
+      },
+      {
+        "src": "families.webp",
+        "width": 780,
+        "height": 1560,
+        "alt": "Find the Families game: sixteen words to sort into four groups",
+        "caption": "Find the Families"
+      },
+      {
+        "src": "catch-and-sort.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Catch & Sort game: items fall and are sorted into two baskets",
+        "caption": "Catch & Sort, against the clock"
+      },
+      {
+        "src": "pairs.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Pairs game: a memory game with facts that belong together",
+        "caption": "Pairs: memory with facts"
+      },
+      {
+        "src": "time-dial.webp",
+        "width": 780,
+        "height": 1688,
+        "alt": "Time Dial game after a guess, with the right year and a fact card",
+        "caption": "Time Dial, and the story behind it"
+      }
+    ]
+  }
+}

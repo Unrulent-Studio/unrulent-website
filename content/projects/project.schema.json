@@ -26,7 +26,7 @@
       "type": "string",
       "description": "Small print under the title."
     },
-    "kind": { "enum": ["game", "web-app", "software"] },
+    "kind": { "enum": ["game", "web-app", "software", "series"] },
     "status": { "enum": ["live", "in-the-works"] },
     "accent": {
       "enum": ["purple", "yellow", "pink", "cyan"],

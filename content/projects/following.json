@@ -1,6 +1,6 @@
 {
   "$schema": "./project.schema.json",
-  "order": 3,
+  "order": 4,
   "title": "FOLLOWING",
   "kind": "game",
   "status": "in-the-works",
@@ -15,9 +15,55 @@
   ],
   "highlights": [
     "A living, animated town full of named followers",
-    "Journalists, ex-members, regulators and the tax office as rivals",
+    "Journalists, ex-members, regulators and the tax office on your heels",
+    "Rival movements competing for every town",
     "Endless career with milestones and setbacks",
     "Touch-first, built for phones"
   ],
-  "platforms": ["iOS", "Android"]
+  "platforms": ["Planned for iOS and Android"],
+  "media": {
+    "cover": {
+      "src": "cover.webp",
+      "width": 1200,
+      "height": 900,
+      "alt": "Two FOLLOWING screens: the town with the compound in the middle, and an event about a face on a piece of toast"
+    },
+    "gallery": [
+      {
+        "src": "town.webp",
+        "width": 1560,
+        "height": 720,
+        "alt": "An isometric pastel town in week 73, with the compound in the middle",
+        "caption": "Week 73. It started in a garage"
+      },
+      {
+        "src": "event.webp",
+        "width": 1560,
+        "height": 720,
+        "alt": "Event card \"The Holy Toast\" with three choices and their effects",
+        "caption": "Every miracle has a price"
+      },
+      {
+        "src": "region.webp",
+        "width": 1560,
+        "height": 720,
+        "alt": "Region map with eight towns contested by you and rival movements",
+        "caption": "Eight towns, plenty of rivals"
+      },
+      {
+        "src": "follower.webp",
+        "width": 1560,
+        "height": 720,
+        "alt": "Details of the follower Nils Moreau: traits, devotion, doubt and skills",
+        "caption": "Everyone has a name"
+      },
+      {
+        "src": "newspaper.webp",
+        "width": 1560,
+        "height": 720,
+        "alt": "Front page of The Town Courier: Regional Movement Now Impossible to Avoid",
+        "caption": "You made the news"
+      }
+    ]
+  }
 }
