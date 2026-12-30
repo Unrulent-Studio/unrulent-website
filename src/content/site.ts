@@ -8,6 +8,7 @@ export const site = {
   legal: {
     businessName: "UNRULENT",
     kvk: "96533625",
+    vat: "NL005217430B30",
     /** Must match the address in the KvK register. */
     address: "Grote Brekkenstraat 21, 1317 BS Almere, NL",
   },

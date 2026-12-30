@@ -67,7 +67,14 @@ export function Footer() {
             {site.email}
           </a>
           <br />
-          KvK {site.legal.kvk}
+          KvK {site.legal.kvk} · BTW {site.legal.vat}
+          <br />
+          <Link
+            href="/privacy"
+            className="underline underline-offset-4 transition-colors hover:text-gold"
+          >
+            Privacy
+          </Link>
         </address>
       </div>
     </footer>
